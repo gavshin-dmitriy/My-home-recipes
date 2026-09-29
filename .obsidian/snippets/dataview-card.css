@@ -1,0 +1,71 @@
+/* ===== Карточки для Dataview ===== */
+
+/* Контейнер — flex-раскладка в 2 колонки */
+.cards table.dataview tbody {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: flex-start;
+}
+
+/* Карточка */
+.cards table.dataview tbody tr {
+    display: flex;
+    flex-direction: column;
+    flex: 0 0 calc(50% - 6px);
+    max-width: calc(50% - 6px);
+    background: var(--background-secondary);
+    border-radius: 8px;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 1px solid var(--background-modifier-border);
+}
+
+/* Все ячейки — блочные */
+.cards table.dataview tbody tr td {
+    display: block;
+    padding: 2px 0;
+    border: none;
+    background: none;
+    font-size: 0.85em;
+}
+
+/* 1-я ячейка — название рецепта */
+.cards table.dataview tbody tr td:nth-child(1) {
+    font-weight: 600;
+    font-size: 1em;
+    margin-bottom: 6px;
+}
+
+/* 2-я ячейка — фото */
+.cards table.dataview tbody tr td:nth-child(2) img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 8px;
+}
+
+/* 3-я ячейка — время и калории */
+.cards table.dataview tbody tr td:nth-child(3) {
+    font-size: 0.8em;
+    color: var(--text-muted);
+    margin-bottom: 6px;
+}
+
+/* 4-я ячейка — описание, обрезаем до 4 строк */
+.cards table.dataview tbody tr td:nth-child(4) {
+    font-size: 0.8em !important;
+    color: var(--text-muted) !important;
+    line-height: 1.3 !important;
+    max-height: 5.2em !important;
+    overflow: hidden !important;
+    display: -webkit-box !important;
+    -webkit-line-clamp: 4 !important;
+    -webkit-box-orient: vertical !important;
+}
+
+/* Убираем заголовки таблицы */
+.cards table.dataview thead {
+    display: none;
+}
