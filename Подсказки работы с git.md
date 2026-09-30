@@ -90,6 +90,10 @@ git config --global credential.helper store
 
 После этого токен запросится один раз и сохранится.
 
+##  адреса и явки
+
+Репозиторий: git@github.com:gavshin-dmitriy/My-home-recipes.git
+
 ## 🔧 Алиасы в `.bashrc`
 
 Открыть файл:
