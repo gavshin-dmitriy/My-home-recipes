@@ -1,6 +1,7 @@
 {
   "baseFontSize": 16,
   "enabledCssSnippets": [
-    "dataview-card"
+    "dataview-card",
+    "dataview-wide-tables"
   ]
 }

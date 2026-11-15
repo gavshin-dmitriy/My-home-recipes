@@ -1,0 +1,27 @@
+/* Делает колонки Dataview шире и предотвращает сжатие текста */
+.dataview.table-view-table td,
+.dataview.table-view-table th {
+    min-width: 120px !important; /* Минимальная ширина для каждой колонки */
+    white-space: normal !important; /* Разрешает перенос, но не сжимает до одной буквы */
+}
+
+/* Даёт колонке "Для каких блюд" больше места */
+.dataview.table-view-table td:last-child {
+    min-width: 250px !important;
+}
+
+/* Зачеркиваем вложенный список, если главный пункт выполнен */
+li.task-list-item.is-checked details,
+li.task-list-item.is-checked ul {
+    text-decoration: line-through !important;
+    opacity: 0.5;
+}
+
+/* Делаем кнопку "Для каких блюд" аккуратной и ненавязчивой */
+details summary {
+    cursor: pointer;
+    color: var(--text-muted);
+    font-size: 0.85em;
+    margin-top: 4px;
+    margin-bottom: 4px;
+}
