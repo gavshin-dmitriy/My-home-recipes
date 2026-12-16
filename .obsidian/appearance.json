@@ -3,5 +3,6 @@
   "enabledCssSnippets": [
     "dataview-card",
     "dataview-wide-tables"
-  ]
+  ],
+  "showRibbon": true
 }
